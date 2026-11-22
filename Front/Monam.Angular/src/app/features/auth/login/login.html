@@ -1,0 +1,95 @@
+
+<div class="min-h-screen flex items-center justify-center bg-slate-950 px-4 py-10" dir="rtl">
+
+  <div class="w-full max-w-md">
+
+    <!-- Logo -->
+    <div class="mb-8 text-center">
+      <div class="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-2xl bg-teal-500 text-3xl font-bold text-white shadow-lg shadow-teal-500/20">
+        م
+      </div>
+
+      <h1 class="text-3xl font-bold tracking-wider text-white">
+        MONAM
+      </h1>
+
+      <p class="mt-2 text-sm text-slate-400">
+        سامانه مدیریت اطلاعات مکانی
+      </p>
+    </div>
+
+    <!-- Login Card -->
+    <div class="rounded-2xl border border-slate-800 bg-slate-900 p-8 shadow-2xl">
+
+      <div class="mb-8">
+        <h2 class="text-2xl font-bold text-white">
+          خوش آمدید
+        </h2>
+
+        <p class="mt-2 text-sm text-slate-400">
+          برای ورود به سامانه اطلاعات خود را وارد کنید.
+        </p>
+      </div>
+
+      <form (ngSubmit)="onSubmit()" class="space-y-5">
+
+        <!-- Username -->
+        <div>
+          <label for="username" class="mb-2 block text-sm font-medium text-slate-300">
+            نام کاربری
+          </label>
+
+          <input
+            id="username"
+            name="username"
+            type="text"
+            [(ngModel)]="username"
+            autocomplete="username"
+            placeholder="نام کاربری خود را وارد کنید"
+            class="w-full rounded-xl border border-slate-700 bg-slate-800 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20"
+          />
+        </div>
+
+        <!-- Password -->
+        <div>
+          <label for="password" class="mb-2 block text-sm font-medium text-slate-300">
+            رمز عبور
+          </label>
+
+          <input
+            id="password"
+            name="password"
+            type="password"
+            [(ngModel)]="password"
+            autocomplete="current-password"
+            placeholder="رمز عبور خود را وارد کنید"
+            class="w-full rounded-xl border border-slate-700 bg-slate-800 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20"
+          />
+        </div>
+
+        <!-- Message -->
+        @if (message) {
+          <div class="rounded-lg border border-amber-500/20 bg-amber-500/10 p-3 text-sm text-amber-300">
+            {{ message }}
+          </div>
+        }
+
+        <!-- Submit -->
+        <button
+          type="submit"
+          class="w-full rounded-xl bg-teal-500 py-3 font-semibold text-white transition hover:bg-teal-400 active:scale-[0.99]"
+        >
+          ورود به سامانه
+        </button>
+
+      </form>
+    </div>
+
+    <!-- Footer -->
+    <div class="mt-6 flex justify-between text-xs text-slate-500">
+      <span>MONAM GIS</span>
+      <span>© 2026 All rights reserved</span>
+    </div>
+
+  </div>
+</div>

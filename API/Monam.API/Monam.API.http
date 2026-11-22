@@ -1,0 +1,6 @@
+@Monam.API_HostAddress = http://localhost:5126
+
+GET {{Monam.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
