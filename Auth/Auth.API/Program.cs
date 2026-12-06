@@ -9,7 +9,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Register services
 builder.Services.AddOpenApi();
-
+builder.Services.AddControllers();
 builder.Services.AddApplication(builder.Configuration);
 builder.Services.AddInfrastructure(builder.Configuration);
 
@@ -56,6 +56,7 @@ app.UseHttpsRedirection();
 // JWT middleware
 app.UseAuthentication();
 app.UseAuthorization();
+app.MapControllers();
 
 // Weather forecast endpoint
 var summaries = new[]
